@@ -1,6 +1,6 @@
 # EyeQuant for Claude
 
-Discover quantitative trend signals from EyeQuant AI across stocks, ETFs, crypto, and forex. Explore current and historical signals, track the assets you care about, and manage your watchlists. EyeQuant models are validated using out-of-sample data. For informational and research purposes only; not investment advice or a recommendation to buy, sell, or hold any financial asset.
+Discover quantitative trend signals from EyeQuant AI across stocks, ETFs, and forex. Explore current and historical signals, track the assets you care about, and manage your watchlists. EyeQuant models are validated using out-of-sample data. For informational and research purposes only; not investment advice or a recommendation to buy, sell, or hold any financial asset.
 
 This plugin connects Claude to EyeQuant's remote MCP server at `https://www.eyequant.ai/mcp`. It includes a skill for interpreting signals, reviewing history, checking account access, and managing watchlists. The plugin contains no local server or credentials.
 
